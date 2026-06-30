@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+.expo/
+.env
+*.log
+
+web/dist/
+web/node_modules/
+mobile/node_modules/
+backend/target/
+backend/*.log
